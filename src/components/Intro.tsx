@@ -9,6 +9,20 @@ const Intro = () => {
   const { lang } = useContext(LangContext);
   return (
     <div className='flex flex-col md:flex-row items-center bg-[#171C22] py-20 md:px-30 px-10 md:h-screen'>
+        <motion.div 
+        initial={{ opacity: 0, y: 50 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.5 }}
+        className='md:w-1/2 mt-10'>
+          <Image 
+            src="/photo.svg"
+            width={400}
+            height={400}
+            alt='Me'
+            
+          />
+        </motion.div>
         <div className='md:w-1/2'>
             <motion.h1 
             initial={{ opacity: 0, y: 50 }}
@@ -70,20 +84,7 @@ const Intro = () => {
               
             </motion.div>
         </div>
-        <motion.div 
-        initial={{ opacity: 0, y: 50 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
-        transition={{ duration: 0.5 }}
-        className='md:w-1/2 mt-10'>
-          <Image 
-            src="/photo.svg"
-            width={400}
-            height={400}
-            alt='Me'
-            
-          />
-        </motion.div>
+      
     </div>
   )
 }

@@ -1,7 +1,7 @@
 .swiper-pagination {
-  bottom: 10px !important; /* Position from bottom */
+  /* bottom: 10px !important; Position from bottom */
   text-align: center;
-  margin-top: 50px;      /* Horizontal center */
+  margin-top: 100px;      /* Horizontal center */
 }
 
 .swiper-pagination-bullet {

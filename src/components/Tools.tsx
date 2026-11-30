@@ -19,7 +19,7 @@ function Tools() {
             {lang === 'english' ? 'Tools I use' : 'Outils'}
         </motion.h2>
         <div       
-        className='mt-2 flex flex-col'>
+        className='mt-2 grid grid-cols-2 md:grid-cols-3 gap-4'>
             {tools.map((tool,index) => {
                 return (
                     <motion.div
@@ -28,11 +28,11 @@ function Tools() {
                         viewport={{ once: true }}
                         transition={{ duration: 0.5 ,delay: 0.5}}  
                         key={index} 
-                        className='flex flex-wrap rounded-sm md:px-10 md:py-2 bg-[#171C22] md:grow m-4'>
+                        className='flex flex-wrap justify-around    rounded-sm md:px-10 md:py-2 bg-[#171C22] md:grow m-4'>
                         
                         {tool.items.map((item, idx) => {
                             return (
-                                <div className='flex flex-col grow items-center p-2 m-2 rounded' key={idx}>
+                                <div className='flex flex-col  items-center p-2 m-2 rounded' key={idx}>
                                     <Image src={item.icon} alt={item.name} width={20} height={20} />
                                     <p className='text-sm text-white font-lighter mt-2 ms-2'>{item.name}</p>
                                 </div>
