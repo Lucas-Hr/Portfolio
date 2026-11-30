@@ -4,7 +4,6 @@ import { Github, Facebook, Linkedin} from 'lucide-react';
 import React from 'react'
 import Image from 'next/image'
 import contactData from '@/data/ContactData'
-import { motion } from 'framer-motion';
 import { LangContext } from '@/context/LangContext';
 import { useContext } from 'react';
 import { useEffect, useState } from 'react';
