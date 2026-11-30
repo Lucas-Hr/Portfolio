@@ -40,7 +40,8 @@ const tools = [
     {
         name : "Design Tools",
         items : [
-            { name : "Figma", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" }
+            { name : "Figma", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" },
+            { name : "Canva", icon : "https://static.cdnlogo.com/logos/c/41/canva.svg"}
         ]
     }
 ]

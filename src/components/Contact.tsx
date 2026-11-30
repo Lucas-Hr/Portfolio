@@ -4,7 +4,6 @@ import { Github, Facebook, Linkedin} from 'lucide-react';
 import React from 'react'
 import Image from 'next/image'
 import contactData from '@/data/ContactData'
-import { motion } from 'framer-motion';
 import { LangContext } from '@/context/LangContext';
 import { useContext } from 'react';
 import { useEffect, useState } from 'react';
@@ -23,20 +22,12 @@ const Contact = () => {
   const { lang } = useContext(LangContext);
   return (
     <div className='bg-[#060606] px-10 md:px-30 py-20' id='contact'>
-        <motion.h2 
-        initial={{ opacity: 0, y: 50 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
-        transition={{ duration: 0.5 }}
+        <h2 
         className='text-lg  md:text-2xl text-[#2AD883] font-bold'>
             {lang === 'english' ? 'Contact me' : 'Contactez-moi'}
-        </motion.h2>
+        </h2>
         <div className='flex flex-col justify-between'>
-            <motion.div 
-            initial={{ opacity: 0, y: 50 }}
-            whileInView={{ opacity: 1, y : 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: 0.5 }}
+            <div 
             className='mt-4'>
             {contactData.map((c, index) => {
                 return(
@@ -48,12 +39,8 @@ const Contact = () => {
                     </div>
                 )
             })}
-            </motion.div>
-            <motion.div 
-                initial={{ opacity: 0, y: 50 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.5, delay: 1 }}
+            </div>
+            <div 
                 className='mt-8 flex '
             >
                 <Link href='https://github.com/Lucas-Hr' target='_blank'>
@@ -65,7 +52,7 @@ const Contact = () => {
                 <Link href='https://web.facebook.com/lukass.entsu' target='_blank'>
                     <Facebook className='text-[#2AD883] cursor-pointer ms-8' />
                 </Link> 
-            </motion.div>
+            </div>
         </div>
         
     </div>

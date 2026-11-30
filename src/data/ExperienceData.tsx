@@ -3,8 +3,8 @@ const experienceData = [
         titleFrench : "Développeur Mobile - Temps partiel",
         titleEnglish : "Mobile Developer - Part-time",
         entreprise : "Vid\'eo Marketplace",
-        dateFrench : "Août 2025 - Aujourd\'hui",
-        dateEnglish : "August 2025 - Today",
+        dateFrench : "Août 2025 - Août 2026",
+        dateEnglish : "August 2025 - August 2026",
         descriptionFrench : [
             "Développement de nouvelles fonctionnalités (Messagerie, recherche de produits, vente de produits, retour de produit, ...)",
             "Intégration d\'API",
@@ -40,7 +40,7 @@ const experienceData = [
         technologies : ["React.js", "Next.js", "TailwindCSS", "MongoDB"]
     },
     {
-        titleFrench : "Enseignant Informtique (Systèmes Informatiques et Développement web)",
+        titleFrench : "Enseignant Informatique (Systèmes Informatiques et Développement web)",
         titleEnglish : "Computer Science Teacher (Computer System and Web Developpement)",
         entreprise : "Lycée Privé La Printanière Ambohitrarahaba",
         dateFrench : "Septembre 2024 - Juin 2025",
